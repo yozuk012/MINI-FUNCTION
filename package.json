@@ -1,0 +1,23 @@
+{
+  "name": "mini-function",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "bin": {
+    "gen-mini": "./bin/cli.js",
+    "gen-func": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/convert-image.node.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "postcss": "^8.5.34",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5"
+  }
+}
