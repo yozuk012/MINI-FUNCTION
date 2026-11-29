@@ -15,7 +15,7 @@ export async function generateFunctions({
   ids,
   outDir,
   cwd,
-  force = false,
+  force = true,
   dryRun = false,
 }) {
   if (!Array.isArray(ids) || ids.length === 0) {

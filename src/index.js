@@ -122,7 +122,7 @@ async function runGenerate(tokens, cwd) {
     ids: selectedIds,
     outDir,
     cwd,
-    force: options.force,
+    force: options.noForce ? false : true,
     dryRun: options.dryRun,
   });
 
