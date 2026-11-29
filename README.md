@@ -1,6 +1,3 @@
-Berikut `README.md` versi lengkap dengan tambahan link demo yang bisa langsung Anda isi URL-nya:
-
-```markdown
 # mini-function
 
 Kumpulan fungsi utilitas JavaScript ringan untuk kebutuhan pengembangan web sehari-hari.
@@ -22,30 +19,27 @@ Buka folder `templates/`, pilih file fungsi yang dibutuhkan, lalu salin langsung
 Clone repositori ini lalu tautkan secara global di komputer Anda:
 
 ```bash
-git clone [https://github.com/username/mini-function.git](https://github.com/username/mini-function.git)
-cd mini-function
+git clone [https://github.com/yozuk012/MINI-FUNCTION.git](https://github.com/yozuk012/MINI-FUNCTION.git)
+cd MINI-FUNCTION
 npm install
 npm link
-
 ```
 
 Setelah itu, Anda bisa langsung menjalankan perintah CLI-nya di proyek mana pun:
 
 ```bash
 gen-mini
-
 ```
 
 ---
 
 ## Daftar Fungsi (`templates/`)
 
-* **Currency:** `format-currency.js` — Format angka ke mata uang Rupiah.
-* **Date:** `format-date-indo.js`, `time-ago.js` — Format tanggal Indonesia & waktu relatif.
-* **ID:** `generate-random-id.js` — Generator ID acak & nama file unik.
-* **Image:** `convert-image.js` — Konversi PNG/JPG ke WEBP *(khusus Node.js / server-side, butuh `sharp`)*.
-* **Object:** `clean-object.js` — Hapus properti kosong/null pada object.
-* **Security:** `sanitize-input.js` — Sanitasi input dasar (XSS, HTML, URL, SQL).
-* **Text:** `slugify.js`, `truncate-text.js` — Buat slug URL & potong teks panjang.
-* **Validation:** `validators.js` — Validasi form, email, password, angka, dan file upload.
-
+- **Currency:** `format-currency.js` — Format angka ke mata uang Rupiah.
+- **Date:** `format-date-indo.js`, `time-ago.js` — Format tanggal Indonesia & waktu relatif.
+- **ID:** `generate-random-id.js` — Generator ID acak & nama file unik.
+- **Image:** `convert-image.js` — Konversi PNG/JPG ke WEBP *(khusus Node.js / server-side, butuh `sharp`)*.
+- **Object:** `clean-object.js` — Hapus properti kosong/null pada object.
+- **Security:** `sanitize-input.js` — Sanitasi input dasar (XSS, HTML, URL, SQL).
+- **Text:** `slugify.js`, `truncate-text.js` — Buat slug URL & potong teks panjang.
+- **Validation:** `validators.js` — Validasi form, email, password, angka, dan file upload.
