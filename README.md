@@ -1,7 +1,11 @@
+Berikut `README.md` versi lengkap dengan tambahan link demo yang bisa langsung Anda isi URL-nya:
+
 ```markdown
 # mini-function
 
 Kumpulan fungsi utilitas JavaScript ringan untuk kebutuhan pengembangan web sehari-hari.
+
+🔗 **Live Demo:** [Lihat Demo Web](https://mini-function-demo-omega.vercel.app/)
 
 > **Status Publikasi:** Tools ini belum dipublikasikan ke npm (dan mungkin hanya akan didaftarkan ke npm jika benar-benar diperlukan—jika tidak, repositori ini akan tetap dipertahankan untuk penggunaan pribadi dan beberapa pihak).
 
@@ -45,6 +49,3 @@ gen-mini
 * **Text:** `slugify.js`, `truncate-text.js` — Buat slug URL & potong teks panjang.
 * **Validation:** `validators.js` — Validasi form, email, password, angka, dan file upload.
 
-```
-
-```
