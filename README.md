@@ -2,7 +2,7 @@
 
 Kumpulan fungsi utilitas JavaScript ringan untuk kebutuhan pengembangan web sehari-hari.
 
-🔗 **Live Demo:** [Lihat Demo Web](https://mini-function-demo-omega.vercel.app/)
+🔗 **Live Demo:** [Lihat Demo Web](mini-func.demo.achmadaldino.my.id)
 
 > **Status Publikasi:** Tools ini belum dipublikasikan ke npm (dan mungkin hanya akan didaftarkan ke npm jika benar-benar diperlukan—jika tidak, repositori ini akan tetap dipertahankan untuk penggunaan pribadi dan beberapa pihak).
 
